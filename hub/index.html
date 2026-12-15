@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manidhar Web Lab — Working Sites</title>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #09090b;
+      color: #fafafa;
+      min-height: 100vh;
+      line-height: 1.5;
+    }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+    header { margin-bottom: 2.5rem; }
+    header p.kicker { color: #22d3ee; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 0.5rem; }
+    h1 { font-size: clamp(1.75rem, 4vw, 2.5rem); letter-spacing: -0.03em; margin-bottom: 0.75rem; }
+    .lead { color: #a1a1aa; max-width: 36rem; }
+    .grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); margin-top: 2rem; }
+    a.card {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      border: 1px solid #27272a;
+      border-radius: 1rem;
+      padding: 1.25rem;
+      background: #18181b;
+      transition: border-color 0.15s, transform 0.15s;
+    }
+    a.card:hover { border-color: #22d3ee; transform: translateY(-2px); }
+    .tag { font-size: 0.7rem; color: #22d3ee; font-weight: 600; margin-bottom: 0.35rem; }
+    .card h2 { font-size: 1.1rem; margin-bottom: 0.4rem; }
+    .card p { font-size: 0.875rem; color: #a1a1aa; }
+    footer { margin-top: 3rem; font-size: 0.8rem; color: #71717a; }
+    footer a { color: #22d3ee; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <p class="kicker">Manidhar Web Lab</p>
+      <h1>Working demos — no placeholders</h1>
+      <p class="lead">Five production-built React + Vite + Tailwind sites from the lab monorepo. Open any card to run the local build (or deploy the project folder).</p>
+    </header>
+    <div class="grid">
+      <a class="card" href="../projects/ai-saas-landing/dist/index.html">
+        <div class="tag">SaaS Landing</div>
+        <h2>Aether AI</h2>
+        <p>Full landing: hero, features, pricing, testimonials, Framer Motion.</p>
+      </a>
+      <a class="card" href="../projects/startup-mvp/dist/index.html">
+        <div class="tag">Startup MVP</div>
+        <h2>Nova</h2>
+        <p>Waitlist MVP shell for validating product ideas fast.</p>
+      </a>
+      <a class="card" href="../projects/portfolio-dark/dist/index.html">
+        <div class="tag">Portfolio</div>
+        <h2>Dark Portfolio</h2>
+        <p>Theme toggle, project grid, about & contact.</p>
+      </a>
+      <a class="card" href="../projects/fintech-dashboard/dist/index.html">
+        <div class="tag">Dashboard</div>
+        <h2>LedgerX</h2>
+        <p>Fintech overview UI: stats, cash-flow bars, activity feed.</p>
+      </a>
+      <a class="card" href="../projects/agency-site/dist/index.html">
+        <div class="tag">Agency</div>
+        <h2>Apex Studio</h2>
+        <p>Bold agency site: services, work list, team, CTA.</p>
+      </a>
+    </div>
+    <footer>
+      Source: <a href="https://github.com/Manidhar8008/manidhar-web-lab">github.com/Manidhar8008/manidhar-web-lab</a>
+      · Run each project with <code>npm run dev</code> inside <code>projects/&lt;name&gt;</code>
+    </footer>
+  </div>
+</body>
+</html>
