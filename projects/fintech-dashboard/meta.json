@@ -2,7 +2,7 @@
   "title": "Fintech Dashboard",
   "description": "Interactive financial dashboard UI with real-time data visualization capabilities",
   "type": "demo",
-  "status": "live",
+  "status": "built",
   "live_url": "#",
   "github_folder": "projects/fintech-dashboard",
   "screenshot_path": "assets/screenshots/fintech-dashboard-hero.png",
@@ -13,5 +13,6 @@
     "bundle_size_kb": 52
   },
   "featured": true,
-  "order": 4
+  "order": 4,
+  "build_ready": true
 }
