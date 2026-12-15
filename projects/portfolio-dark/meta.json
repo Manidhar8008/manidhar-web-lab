@@ -1,17 +1,18 @@
 {
   "title": "Dark Portfolio",
-  "description": "Professional portfolio with dark theme, smooth animations, and project showcase",
+  "description": "Professional portfolio with dark theme and modern design",
   "type": "demo",
-  "status": "live",
+  "status": "built",
   "live_url": "#",
   "github_folder": "projects/portfolio-dark",
   "screenshot_path": "assets/screenshots/portfolio-dark-hero.png",
-  "tags": ["React", "Dark Mode", "Portfolio", "Animations"],
+  "tags": ["React", "Portfolio", "Dark Theme"],
   "performance": {
     "lighthouse": 93,
     "core_web_vitals": "all_good",
     "bundle_size_kb": 48
   },
   "featured": true,
-  "order": 3
+  "order": 3,
+  "build_ready": true
 }
